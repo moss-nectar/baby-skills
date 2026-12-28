@@ -1,0 +1,8 @@
+name: "amazon_listing_optimization"
+title: "Amazon Listing Optimization"
+description: "Audit and rewrite Amazon US listings (title, bullets, A+, backend keywords, Q&A) with keyword coverage scoring and evidence-based claims, for cundao plastic cups and similar products."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: "unit_economics_pricing"
+title: "Unit Economics and Pricing"
+description: "Compute per-unit contribution margin, break-even ad cost and pricing floors for lumieara and Mercado Libre test products from the seller's real numbers, showing every formula and labeling every assumption."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: "supplier_quote_comparison"
+title: "Supplier Quote Comparison"
+description: "Compare 1688/supplier quotes on landed cost and margin, flag IP, trademark and safety-certification risks, and propose sample orders that wait for the user's explicit yes and budget."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

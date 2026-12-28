@@ -1,0 +1,8 @@
+name: "ecommerce_visual_storyboard"
+title: "Ecommerce Visual Storyboard"
+description: "Plan a product image set before editing: evidence ledger, style lock, per-image storyboard and on-image copy for Amazon A+, Shopify PDP and Mercado Libre listings, without fabricating claims."
+category: "Business"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
