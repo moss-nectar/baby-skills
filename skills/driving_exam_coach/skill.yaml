@@ -1,0 +1,8 @@
+name: "driving_exam_coach"
+title: "Driving Exam Coach"
+description: "Subject 2 (科目二) automatic-transmission coaching: side-parking timing, mirror setup, exam-site point memorization, spaced review until the 2027-01-09 exam."
+category: "Learning"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: "personal_money_jar"
+title: "Personal Money Jar"
+description: "Simple personal budgeting and debt-payoff planning: repayment calendar, spending jars, side-business cash separation, no investment advice."
+category: "Life"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

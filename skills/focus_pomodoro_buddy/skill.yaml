@@ -1,0 +1,8 @@
+name: "focus_pomodoro_buddy"
+title: "Focus Pomodoro Buddy"
+description: "Pomodoro focus sessions with body-doubling companionship, tiny-habit design and anti-procrastination plans for work and side-business tasks."
+category: "Life"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

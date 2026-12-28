@@ -1,0 +1,8 @@
+name: "meal_decision_kitchen"
+title: "Meal Decision and Simple Kitchen"
+description: "End lunch indecision and plan simple home meals: pantry-first weekly menus, leftover linkage, consolidated shopping list, Chaoshan-friendly quick cooking."
+category: "Life"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

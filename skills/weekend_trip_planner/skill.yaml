@@ -1,0 +1,8 @@
+name: "weekend_trip_planner"
+title: "Weekend Trip Planner"
+description: "Fun, low-effort weekend and short-trip planning from Chenghai/Shantou: food-first itineraries, packing lists, budget caps, rainy-day backups."
+category: "Life"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

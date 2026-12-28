@@ -1,0 +1,8 @@
+name: "desk_stretch_sleep"
+title: "Desk Stretch and Sleep Reset"
+description: "Short stretch breaks for sedentary ops work, ear-piercing-safe posture notes, and a realistic sleep/wake reset around an 8:10 workday start."
+category: "Health"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
